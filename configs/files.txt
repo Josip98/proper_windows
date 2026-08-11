@@ -9,3 +9,4 @@ git/.gitconfig                              | %USERPROFILE%\.gitconfig
 claude/settings.json                        | %USERPROFILE%\.claude\settings.json
 claude/CLAUDE.md                            | %USERPROFILE%\.claude\CLAUDE.md
 claude/keybindings.json                     | %USERPROFILE%\.claude\keybindings.json
+claude/skills/windows-replicate/SKILL.md    | %USERPROFILE%\.claude\skills\windows-replicate\SKILL.md

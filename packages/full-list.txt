@@ -1,0 +1,79 @@
+﻿Name                                                         Id                                                                                    Version            Available     Source
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+AMD Chipset Software                                         ARP\Machine\X86\AMD_Chipset_IODrivers                                                 7.09.23.2230                     
+App Installer                                                Microsoft.AppInstaller                                                                1.29.279.0         1.29.280.0    winget
+AV1 Video Extension                                          MSIX\Microsoft.AV1VideoExtension_2.0.24.0_x64__8wekyb3d8bbwe                          2.0.24.0                         
+AVC Encoder Video Extension                                  MSIX\Microsoft.AVCEncoderVideoExtension_1.1.23.0_x64__8wekyb3d8bbwe                   1.1.23.0                         
+Brave                                                        ARP\Machine\X86\BraveSoftware Brave-Browser                                           151.1.93.134                     
+CPUID CPU-Z 2.19                                             CPUID.CPU-Z                                                                           2.19               2.20          winget
+Git                                                          Git.Git                                                                               2.55.0.3                         winget
+HEIF Image Extension                                         MSIX\Microsoft.HEIFImageExtension_1.2.36.0_x64__8wekyb3d8bbwe                         1.2.36.0                         
+HEVC Video Extensions from Device Manufacturer               MSIX\Microsoft.HEVCVideoExtension_2.5.10.0_x64__8wekyb3d8bbwe                         2.5.10.0                         
+Ink.Handwriting.en-US.1.0                                    MSIX\Microsoft.Ink.Handwriting.en-US.1.0_0.1248.2215.0_x64__8wekyb3d8bbwe             0.1248.2215.0                    
+Ink.Handwriting.en-US.1.0                                    MSIX\Microsoft.Ink.Handwriting.en-US.1.0_0.1248.2215.0_x86__8wekyb3d8bbwe             0.1248.2215.0                    
+Ink.Handwriting.Main.en-US.1.0                               MSIX\Microsoft.Ink.Handwriting.Main.en-US.1.0.1_0.1248.2215.0_x64__8wekyb3d8bbwe      0.1248.2215.0                    
+Intel(R) Network Connections 26.2.0.1                        ARP\Machine\X64\PROSetDX                                                              26.2.0.1                         
+League of Legends                                            ARP\User\X64\Riot Game league_of_legends.live                                         Unknown                          
+LibreHardwareMonitor                                         LibreHardwareMonitor.LibreHardwareMonitor                                             0.9.6                            winget
+Logitech G HUB                                               Logitech.GHUB                                                                         2026.5.939708                    winget
+Microsoft .Net Native Framework Package 2.2                  MSIX\Microsoft.NET.Native.Framework.2.2_2.2.29512.0_x86__8wekyb3d8bbwe                2.2.29512.0                      
+Microsoft .Net Native Runtime Package 2.2                    Microsoft.DotNet.Native.Runtime                                                       2.2.28604.0                      winget
+Microsoft Edge                                               Microsoft.Edge                                                                        151.0.4129.72      151.0.4129.78 winget
+Microsoft Edge                                               MSIX\Microsoft.MicrosoftEdge.Stable_151.0.4129.72_neutral__8wekyb3d8bbwe              151.0.4129.72                    
+Microsoft Store                                              MSIX\Microsoft.WindowsStore_22606.1401.13.0_x64__8wekyb3d8bbwe                        22606.1401.13.0                  
+Microsoft Visual C++ 2013 Redistributable (x64) - 12.0.30501 Microsoft.VCRedist.2013.x64                                                           12.0.30501.0       12.0.40664.0  winget
+Microsoft Visual C++ 2013 Redistributable (x86) - 12.0.30501 Microsoft.VCRedist.2013.x86                                                           12.0.30501.0       12.0.40664.0  winget
+Microsoft Visual C++ 2015 UWP Desktop Runtime Package        Microsoft.VCLibs.Desktop.14                                                           14.0.33728.0                     winget
+Microsoft Visual C++ 2015 UWP Desktop Runtime Package        Microsoft.VCLibs.Desktop.14                                                           14.0.33728.0                     winget
+Microsoft Visual C++ 2015 UWP Runtime Package                Microsoft.VCLibs.14                                                                   14.0.33519.0                     winget
+Microsoft Visual C++ 2015 UWP Runtime Package                Microsoft.VCLibs.14                                                                   14.0.33519.0                     winget
+Microsoft Visual C++ v14 Redistributable (x64) - 14.51.36247 Microsoft.VCRedist.2015+.x64                                                          14.51.36247.0                    winget
+Microsoft Visual C++ v14 Redistributable (x86) - 14.51.36247 Microsoft.VCRedist.2015+.x86                                                          14.51.36247.0                    winget
+Microsoft.UI.Xaml.2.8                                        Microsoft.UI.Xaml.2.8                                                                 8.2511.26001.0                   winget
+Microsoft.UI.Xaml.2.8                                        Microsoft.UI.Xaml.2.8                                                                 8.2501.31001.0                   winget
+MPEG-2 Video Extension                                       MSIX\Microsoft.MPEG2VideoExtension_1.2.13.0_x64__8wekyb3d8bbwe                        1.2.13.0                         
+MSI Center                                                   MSIX\9426MICRO-STARINTERNATION.MSICenter_2.0.71.0_x64__kzh8wxbdkxb8p                  2.0.71.0                         
+Nefarius Virtual Gamepad Emulation Bus Driver                ViGEm.ViGEmBus                                                                        1.17.333.0         1.22.0        winget
+Neovim                                                       Neovim.Neovim                                                                         0.12.4                           winget
+NVIDIA App 11.0.6.383                                        ARP\Machine\X64\{B2FE1952-0186-46C3-BAEC-A80AA35AC5B8}_Display.NvApp                  11.0.6.383                       
+NVIDIA Control Panel                                         MSIX\NVIDIACorp.NVIDIAControlPanel_8.1.969.0_x64__56jybvy8sckqj                       8.1.969.0                        
+NVIDIA FrameView SDK 1.5.11821.36727370                      ARP\Machine\X64\{B2FE1952-0186-46C3-BAEC-A80AA35AC5B8}_FrameViewSdk                   1.5.11821.36727370               
+NVIDIA Graphics Driver 595.71                                ARP\Machine\X64\{B2FE1952-0186-46C3-BAEC-A80AA35AC5B8}_Display.Driver                 595.71                           
+NVIDIA HD Audio Driver 1.4.5.7                               ARP\Machine\X64\{B2FE1952-0186-46C3-BAEC-A80AA35AC5B8}_HDAudio.Driver                 1.4.5.7                          
+NVIDIA PhysX System Software 9.23.1019                       Nvidia.PhysX                                                                          9.23.1019                        winget
+OBS Studio                                                   OBSProject.OBSStudio                                                                  32.2.1                           winget
+PawnIO                                                       namazso.PawnIO                                                                        2.1.0.0            2.2.0         winget
+PUBG: BATTLEGROUNDS                                          ARP\Machine\X64\Steam App 578080                                                      Unknown                          
+Python 3.13                                                  9PNRBTZXMB4Z                                                                          3.13.3824.0                      msstore
+Raw Image Extension                                          MSIX\Microsoft.RawImageExtension_2.5.24.0_x64__8wekyb3d8bbwe                          2.5.24.0                         
+Realtek Audio Control                                        MSIX\RealtekSemiconductorCorp.RealtekAudioControl_1.53.383.0_x64__dt26b99r8h8gj       1.53.383.0                       
+Realtek Audio Driver                                         ARP\Machine\X86\{F132AF7F-7BCA-4EDE-8A7C-958108FE7DBC}                                6.0.9918.1                       
+Riot Client                                                  ARP\User\X64\Riot Game Riot_Client.                                                   Unknown                          
+Riot Vanguard                                                ARP\Machine\X64\Riot Vanguard                                                         Unknown                          
+Steam                                                        Valve.Steam                                                                           2.10.91.91                       winget
+Store Experience Host                                        MSIX\Microsoft.StorePurchaseApp_22606.1401.2.0_x64__8wekyb3d8bbwe                     22606.1401.2.0                   
+TeamViewer                                                   TeamViewer.TeamViewer                                                                 15.80.4                          winget
+The Talos Principle                                          ARP\Machine\X64\Steam App 257510                                                      Unknown                          
+The Talos Principle 2                                        ARP\Machine\X64\Steam App 835960                                                      Unknown                          
+VLC media player                                             VideoLAN.VLC                                                                          3.0.23                           winget
+VP9 Video Extensions                                         MSIX\Microsoft.VP9VideoExtensions_1.2.20.0_x64__8wekyb3d8bbwe                         1.2.20.0                         
+Web Media Extensions                                         MSIX\Microsoft.WebMediaExtensions_2.1.38.0_x64__8wekyb3d8bbwe                         2.1.38.0                         
+WebP Image Extension                                         MSIX\Microsoft.WebpImageExtension_1.2.14.0_x64__8wekyb3d8bbwe                         1.2.14.0                         
+Widgets Platform Runtime                                     MSIX\Microsoft.WidgetsPlatformRuntime_1.6.19.0_x64__8wekyb3d8bbwe                     1.6.19.0                         
+WinAppRuntime.Main.1.8                                       MSIX\MicrosoftCorporationII.WinAppRuntime.Main.1.8_8000.921.1539.0_x64__8wekyb3d8bbwe 8000.921.1539.0                  
+Windows Application Compatibility Enhancements               MSIX\Microsoft.ApplicationCompatibilityEnhancements_1.2511.9.0_x64__8wekyb3d8bbwe     1.2511.9.0                       
+Windows Package Manager Source (winget) V2                   MSIX\Microsoft.Winget.Source_2026.811.1846.3_neutral__8wekyb3d8bbwe                   2026.811.1846.3                  
+Windows Security                                             MSIX\Microsoft.SecHealthUI_1000.29628.1000.0_x64__8wekyb3d8bbwe                       1000.29628.1000.0                
+Windows Subsystem for Linux                                  Microsoft.WSL                                                                         2.6.3.0            2.7.11        winget
+Windows Terminal                                             Microsoft.WindowsTerminal                                                             1.24.11911.0                     winget
+Windows Web Experience Pack                                  MSIX\MicrosoftWindows.Client.WebExperience_526.17301.80.0_x64__cw5n1h2txyewy          526.17301.80.0                   
+WindowsAppRuntime.1.5                                        Microsoft.WindowsAppRuntime.1.5                                                       1.5.9                            winget
+WindowsAppRuntime.1.5                                        Microsoft.WindowsAppRuntime.1.5                                                       1.5.9                            winget
+WindowsAppRuntime.1.6                                        Microsoft.WindowsAppRuntime.1.6                                                       1.6.9                            winget
+WindowsAppRuntime.1.6                                        Microsoft.WindowsAppRuntime.1.6                                                       1.6.9                            winget
+WindowsAppRuntime.1.7                                        Microsoft.WindowsAppRuntime.1.7                                                       1.7.8              1.7.9         winget
+WindowsAppRuntime.1.7                                        Microsoft.WindowsAppRuntime.1.7                                                       1.7.8                            winget
+WindowsAppRuntime.1.8                                        Microsoft.WindowsAppRuntime.1.8                                                       > 1.8.9                          winget
+WindowsAppRuntime.1.8                                        Microsoft.WindowsAppRuntime.1.8                                                       > 1.8.9                          winget
+WindowsAppRuntime.2                                          Microsoft.WindowsAppRuntime.2                                                         2.3.1.0                          winget
+WindowsAppRuntime.2                                          Microsoft.WindowsAppRuntime.2                                                         2.3.1.0                          winget

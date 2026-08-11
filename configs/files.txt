@@ -1,0 +1,11 @@
+# Config files tracked by this repo.
+# Format:  repo-relative-path | live-path   (env vars like %USERPROFILE% are expanded)
+# capture.ps1 copies live -> repo; apply.ps1 copies repo -> live. Missing files are skipped.
+
+powershell/Microsoft.PowerShell_profile.ps1 | %USERPROFILE%\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1
+pwsh/Microsoft.PowerShell_profile.ps1       | %USERPROFILE%\Documents\PowerShell\Microsoft.PowerShell_profile.ps1
+terminal/settings.json                      | %LOCALAPPDATA%\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+git/.gitconfig                              | %USERPROFILE%\.gitconfig
+claude/settings.json                        | %USERPROFILE%\.claude\settings.json
+claude/CLAUDE.md                            | %USERPROFILE%\.claude\CLAUDE.md
+claude/keybindings.json                     | %USERPROFILE%\.claude\keybindings.json
